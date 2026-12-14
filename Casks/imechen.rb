@@ -1,13 +1,13 @@
 cask "imechen" do
-  version "1.0.3"
+  version "1.0.4"
 
   on_arm do
-    sha256 "9305a669481615b228b63d9f4667579dd1b2c497b274e7ae7efb3a6091d00cc1"
+    sha256 "a50921d0d6d5fca7841d209b4b6c7739d10f79f5b269a7ab3ba109f3ee92896d"
     url "https://github.com/manomekun/imechen/releases/download/#{version}/imechen_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "7f0ea5e52bda1e5c8fefea50ef2a816747b00de8b31b8a28cc57d86e237c9cec"
+    sha256 "ef7c7ae4d533393ac5480ddf95fe5cd2f05192de18e38999b84124fb4f7c5050"
     url "https://github.com/manomekun/imechen/releases/download/#{version}/imechen_#{version}_x64.dmg"
   end
 
